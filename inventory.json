@@ -1,7 +1,7 @@
 {
   "dealership": "Hub City Volkswagen",
-  "generated_at": "2026-11-18T13:43:39",
-  "vehicle_count": 133,
+  "generated_at": "2026-12-09T23:03:03",
+  "vehicle_count": 136,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -30,6 +30,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Honda Odyssey 2015 for salein Prince George",
+      "vin": "5FNRL5H9XFB505438",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/0132f94f3d0a.html",
+      "condition": "used",
+      "price": 18595.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mazda CX-3 2017 for salein Prince George",
       "vin": "JM1DKFD71H0163709",
       "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/e165316b4baa.html",
@@ -43,14 +51,6 @@
       "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/49a2a0b58feb.html",
       "condition": "used",
       "price": 16595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Volkswagen Passat 2017 for salein Prince George",
-      "vin": "1VWET7A39HC040177",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/cfaf36e27c3a.html",
-      "condition": "used",
-      "price": 18595.0,
       "price_currency": "CAD"
     },
     {
@@ -86,19 +86,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Atlas Cross Sport 2020 for salein Prince George",
-      "vin": "1V2NE2CA2LC225058",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/1a83f764a7d0.html",
+      "name": "Volkswagen Golf 2019 for salein Prince George",
+      "vin": "3VWG57AU7KM032645",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/89fccca275db.html",
       "condition": "used",
-      "price": 27595.0,
+      "price": 20595.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Subaru Crosstrek 2021 for salein Prince George",
-      "vin": "JF2GTHNC1M8341746",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/efc868ba6c15.html",
+      "name": "Volkswagen Jetta 2019 for salein Prince George",
+      "vin": "3VWE57BU4KM023228",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/8f61ba4fd544.html",
       "condition": "used",
-      "price": 26595.0,
+      "price": 20595.0,
       "price_currency": "CAD"
     },
     {
@@ -118,19 +118,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Atlas 2022 for salein Prince George",
-      "vin": "1V2FR2CA3NC539992",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/721c420965cf.html",
+      "name": "Ford Mustang 2023 for salein Prince George",
+      "vin": "1FATP8UH9P5112516",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/c8c63b110eed.html",
       "condition": "used",
-      "price": 39595.0,
+      "price": 30595.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Audi A5 2023 for salein Prince George",
-      "vin": "WAUEACF59PA001589",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/9b708ad77fe8.html",
+      "name": "Volkswagen Taos 2023 for salein Prince George",
+      "vin": "3VV2X7B26PM321755",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/52732a51b6e6.html",
       "condition": "used",
-      "price": 44595.0,
+      "price": 28595.0,
       "price_currency": "CAD"
     },
     {
@@ -138,7 +138,15 @@
       "vin": "3VV8B7AX9PM012402",
       "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/16f9863d7099.html",
       "condition": "used",
-      "price": 34595.0,
+      "price": 32595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Frontier 2024 for salein Prince George",
+      "vin": "1N6ED1EK1RN602039",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/7f57a94b81d5.html",
+      "condition": "used",
+      "price": 49695.0,
       "price_currency": "CAD"
     },
     {
@@ -175,18 +183,18 @@
     },
     {
       "name": "Audi Q3 2025 for salein Prince George",
-      "vin": "WA1AUCF33S1075455",
+      "vin": "WA1AUCF33S1075780",
       "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/5d1394b66276.html",
       "condition": "used",
-      "price": 37595.0,
+      "price": 40595.0,
       "price_currency": "CAD"
     },
     {
       "name": "Volkswagen Atlas 2025 for salein Prince George",
-      "vin": "1V2LR2CAXSC560997",
+      "vin": "1V2BR2CA8SC565286",
       "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/ddeb030c0fc4.html",
       "condition": "used",
-      "price": 47595.0,
+      "price": 49595.0,
       "price_currency": "CAD"
     },
     {
@@ -350,6 +358,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2007 Mazda3in Prince George",
+      "vin": "JM1BK32F471719651",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/d38c7fa40fe0.html",
+      "year": 2007,
+      "make": "Mazda3in",
+      "model": "Prince George",
+      "condition": "used",
+      "price": 3595.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2008 Toyota Highlander Basein Prince George",
       "vin": "JTEES41A082002941",
       "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/16b47cbaec8d.html",
@@ -383,6 +402,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2013 Land Rover Range Rover Evoquein Prince George",
+      "vin": "SALVR2BG5DH826781",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/bce5edeb0f8e.html",
+      "year": 2013,
+      "make": "Land",
+      "model": "Rover Range Rover Evoquein Prince George",
+      "condition": "used",
+      "price": 15595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2015 Honda Odyssey Touring Res & Naviin Prince George",
+      "vin": "5FNRL5H9XFB505438",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/ea9d072b9786.html",
+      "year": 2015,
+      "make": "Honda",
+      "model": "Odyssey",
+      "condition": "used",
+      "price": 18595.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2017 Mazda CX-3 GTin Prince George",
       "vin": "JM1DKFD71H0163709",
       "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/5ce03e330f80.html",
@@ -402,17 +443,6 @@
       "model": "Golf",
       "condition": "used",
       "price": 16595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Volkswagen Passat Highlinein Prince George",
-      "vin": "1VWET7A39HC040177",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/9a950c285494.html",
-      "year": 2017,
-      "make": "Volkswagen",
-      "model": "Passat",
-      "condition": "used",
-      "price": 18595.0,
       "price_currency": "CAD"
     },
     {
@@ -471,25 +501,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Volkswagen Atlas Cross Sport Execlinein Prince George",
-      "vin": "1V2NE2CA2LC225058",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/d2c030310ccc.html",
-      "year": 2020,
+      "name": "2019 Volkswagen Atlas Highlinein Prince George",
+      "vin": "1V2MR2CA5KC562242",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/447560275004.html",
+      "year": 2019,
       "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
+      "model": "Atlas",
       "condition": "used",
-      "price": 27595.0,
+      "price": 29595.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Subaru Crosstrek Limitedin Prince George",
-      "vin": "JF2GTHNC1M8341746",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/2709333b5e04.html",
-      "year": 2021,
-      "make": "Subaru",
-      "model": "Crosstrek",
+      "name": "2019 Volkswagen Golf Comfortlinein Prince George",
+      "vin": "3VWG57AU7KM032645",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/e83af49a8c8c.html",
+      "year": 2019,
+      "make": "Volkswagen",
+      "model": "Golf",
       "condition": "used",
-      "price": 26595.0,
+      "price": 20595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Volkswagen Jetta Highlinein Prince George",
+      "vin": "3VWE57BU4KM023228",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/8e25e5bfe995.html",
+      "year": 2019,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "used",
+      "price": 20595.0,
       "price_currency": "CAD"
     },
     {
@@ -526,25 +567,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Volkswagen Atlas Execlinein Prince George",
-      "vin": "1V2FR2CA3NC539992",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/33ed9b960a39.html",
-      "year": 2022,
+      "name": "2021 Volkswagen Tiguan Highlinein Prince George",
+      "vin": "3VV4B7AX8MM109357",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/8bd4730df9aa.html",
+      "year": 2021,
       "make": "Volkswagen",
-      "model": "Atlas",
+      "model": "Tiguan",
       "condition": "used",
-      "price": 39595.0,
+      "price": 26595.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Audi A5 Technikin Prince George",
-      "vin": "WAUEACF59PA001589",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/c85ba9cae0cd.html",
-      "year": 2023,
-      "make": "Audi",
-      "model": "A5",
+      "name": "2021 Volkswagen Tiguan Highline R-Linein Prince George",
+      "vin": "3VV4B7AXXMM149004",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/c911c5817a14.html",
+      "year": 2021,
+      "make": "Volkswagen",
+      "model": "Tiguan",
       "condition": "used",
-      "price": 44595.0,
+      "price": 23595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Volkswagen Taos Highlinein Prince George",
+      "vin": "3VV2X7B26PM321755",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/82e364af9b6d.html",
+      "year": 2023,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used",
+      "price": 28595.0,
       "price_currency": "CAD"
     },
     {
@@ -555,7 +607,7 @@
       "make": "Volkswagen",
       "model": "Tiguan Comfortline R-Line Black Editionin Prince George",
       "condition": "used",
-      "price": 34595.0,
+      "price": 32595.0,
       "price_currency": "CAD"
     },
     {
@@ -589,6 +641,28 @@
       "model": "Taos",
       "condition": "used",
       "price": 27595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Volkswagen Taos Comfortlinein Prince George",
+      "vin": "3VVVX7B29RM128869",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/cf0afe168edd.html",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used",
+      "price": 29595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Volkswagen Taos Highlinein Prince George",
+      "vin": "3VV4X7B29RM116653",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/d25098df30b7.html",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used",
+      "price": 30595.0,
       "price_currency": "CAD"
     },
     {
@@ -636,28 +710,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Audi Q3 Basein Prince George",
-      "vin": "WA1AUCF33S1075780",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/7c6a589fdc4d.html",
-      "year": 2025,
-      "make": "Audi",
-      "model": "Q3",
-      "condition": "used",
-      "price": 40595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Audi Q3 Basein Prince George",
-      "vin": "WA1AUCF33S1075455",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/0ac114ed2f7d.html",
-      "year": 2025,
-      "make": "Audi",
-      "model": "Q3",
-      "condition": "used",
-      "price": 37595.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Volkswagen Atlas Highlinein Prince George",
       "vin": "1V2BR2CA8SC565286",
       "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/fdad5f3dfa14.html",
@@ -666,17 +718,6 @@
       "model": "Atlas",
       "condition": "used",
       "price": 49595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Volkswagen Atlas Comfortline 2.0 Tsiin Prince George",
-      "vin": "1V2LR2CAXSC560997",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/194c00a99c68.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Atlas",
-      "condition": "used",
-      "price": 47595.0,
       "price_currency": "CAD"
     },
     {
@@ -699,17 +740,6 @@
       "model": "Taos",
       "condition": "used",
       "price": 29595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chrysler Pacifica Limitedin Prince George",
-      "vin": "2C4RC1GG3TR264217",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/2070d2626864.html",
-      "year": 2026,
-      "make": "Chrysler",
-      "model": "Pacifica",
-      "condition": "used",
-      "price": 49595.0,
       "price_currency": "CAD"
     },
     {
