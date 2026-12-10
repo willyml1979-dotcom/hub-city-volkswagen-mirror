@@ -1,7 +1,7 @@
 {
   "dealership": "Hub City Volkswagen",
-  "generated_at": "2026-12-09T23:03:03",
-  "vehicle_count": 136,
+  "generated_at": "2026-12-09T23:21:49",
+  "vehicle_count": 152,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1332,6 +1332,182 @@
       "model": "Taos",
       "condition": "new",
       "price": 40812.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Prince George",
+      "vin": "3VVVD7B20VM030803",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/9e08cb7188be.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 42512.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Prince George",
+      "vin": "3VVVD7B25VM031090",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/7340297cfb62.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 42012.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Prince George",
+      "vin": "3VVVD7B28VM029267",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/1e9f77bfe21a.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 42012.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Prince George",
+      "vin": "3VVUD7B22VM031186",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/09a76f2d7af7.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 40812.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Prince George",
+      "vin": "3VVVD7B26VM031020",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/998a5d0fd110.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 42012.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Trendlinein Prince George",
+      "vin": "3VV8D7B27VM029886",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/7a150f491e02.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 37212.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Trendlinein Prince George",
+      "vin": "3VV8D7B29VM030036",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/3897c0dd9495.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 37212.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Prince George",
+      "vin": "3VVUD7B20VM032143",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/369c41a8ef50.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 40812.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Prince George",
+      "vin": "3VVVD7B28VM031892",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/c3514471e8b1.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 42012.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Prince George",
+      "vin": "3VVUD7B21VM032670",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/4fc32caa0a0e.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 40812.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Prince George",
+      "vin": "3VVUD7B20VM032613",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/71afe2782485.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 40812.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortline Blackin Prince George",
+      "vin": "3VV2D7B26VM032672",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/de5c971f6a88.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 42512.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Prince George",
+      "vin": "3VVVD7B28VM032315",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/222e240b3455.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 42012.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Prince George",
+      "vin": "3VVUD7B23VM032167",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/0f4fe181d300.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 40812.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortlinein Prince George",
+      "vin": "3VVUD7B22VM032015",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/f887b7b11dfa.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 40812.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Volkswagen Taos Comfortline Blackin Prince George",
+      "vin": "3VV2D7B24VM030841",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/new/e9e26d7394a5.html",
+      "year": 2027,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "new",
+      "price": 42512.0,
       "price_currency": "CAD"
     },
     {
