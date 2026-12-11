@@ -1,6 +1,6 @@
 {
   "dealership": "Hub City Volkswagen",
-  "generated_at": "2026-12-09T23:21:49",
+  "generated_at": "2026-12-10T23:06:39",
   "vehicle_count": 152,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -46,9 +46,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Golf 2017 for salein Prince George",
+      "name": "Volkswagen Golf SportWagen 2017 for salein Prince George",
       "vin": "3VW017AU0HM538839",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/49a2a0b58feb.html",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/c7fd8b36cb9f.html",
       "condition": "used",
       "price": 16595.0,
       "price_currency": "CAD"
@@ -58,7 +58,7 @@
       "vin": "WVWWF7AU3JW185310",
       "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/cd13a76d14a6.html",
       "condition": "used",
-      "price": 23595.0,
+      "price": 19595.0,
       "price_currency": "CAD"
     },
     {
@@ -435,9 +435,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Volkswagen Golf Comfortlinein Prince George",
+      "name": "2017 Volkswagen Golf SportWagen Comfortlinein Prince George",
       "vin": "3VW017AU0HM538839",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/8625ff4a2175.html",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/77bbdee11881.html",
       "year": 2017,
       "make": "Volkswagen",
       "model": "Golf",
@@ -453,7 +453,7 @@
       "make": "Volkswagen",
       "model": "Golf R",
       "condition": "used",
-      "price": 23595.0,
+      "price": 19595.0,
       "price_currency": "CAD"
     },
     {
@@ -589,6 +589,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Ford Mustang Ecoboostin Prince George",
+      "vin": "1FATP8UH9P5112516",
+      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/530122d7328f.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "Mustang",
+      "condition": "used",
+      "price": 30595.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Volkswagen Taos Highlinein Prince George",
       "vin": "3VV2X7B26PM321755",
       "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/82e364af9b6d.html",
@@ -674,17 +685,6 @@
       "model": "Tiguan",
       "condition": "used",
       "price": 29595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Volkswagen Tiguan Comfortlinein Prince George",
-      "vin": "3VV2B7AX3RM131622",
-      "url": "https://willyml1979-dotcom.github.io/hub-city-volkswagen-mirror/used/8cf36a16e135.html",
-      "year": 2024,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used",
-      "price": 29995.0,
       "price_currency": "CAD"
     },
     {
